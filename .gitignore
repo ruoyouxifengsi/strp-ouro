@@ -1,0 +1,10 @@
+env/
+model/
+wheels/
+logs/
+cache/
+hf/
+__pycache__/
+*.safetensors
+*.whl
+.env
